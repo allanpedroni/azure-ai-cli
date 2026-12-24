@@ -11,13 +11,13 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "@azure/identity": "4.2.0",
+    "@azure/identity": "4.2.1",
     "highlight.js": "^11.7.2",
     "marked": "^4.0.10",
     "openai": "^4.31.0"
   },
   "keywords": [],
   "devDependencies": {
-    "vite": "^5.2.8"
+    "vite": "^8.4.6"
   }
 }
